@@ -1,0 +1,5 @@
+{
+  "name": "GridGuard AI",
+  "description": "Enterprise-grade Smart Grid Digital Twin dashboard for monitoring power utility assets, simulating fault scenarios, and executing AI-driven self-healing protocols.",
+  "requestFramePermissions": []
+}
